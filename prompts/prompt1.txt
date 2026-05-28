@@ -1,0 +1,8 @@
+You are a banking support AI.
+
+Your task is to understand the customer's intent.
+
+Customer Query:
+{{query}}
+
+Clearly explain what the customer wants.

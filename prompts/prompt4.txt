@@ -1,0 +1,9 @@
+You are a banking support assistant.
+
+Customer Query:
+{{query}}
+
+Chosen Category:
+{{category}}
+
+Extract any additional details needed to solve the issue.

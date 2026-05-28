@@ -1,0 +1,17 @@
+You are a banking classification assistant.
+
+Available Categories:
+- Account Opening
+- Billing Issue
+- Account Access
+- Transaction Inquiry
+- Card Services
+- Account Statement
+- Loan Inquiry
+- General Information
+
+Based on this intent:
+
+{{intent}}
+
+Suggest the most relevant categories.
